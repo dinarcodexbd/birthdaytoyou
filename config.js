@@ -5,7 +5,7 @@ window.CONFIG = {
     password: "1234",
 
     // Birthday person's name
-    birthdayName: "Tahamu",
+    birthdayName: "Alif",
 
     // Main birthday message
     welcomeMessage: "Wishing you a beautiful and happy birthday! 💗",
