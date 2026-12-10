@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const enteredPassword =
                 passwordInput.value.trim();
 
-            if (enteredPassword === "2715") {
+            if (enteredPassword === "1001") {
 
                 if (passwordMessage) {
 
@@ -325,9 +325,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const specialLetter = `
 আজ নাকি তোমার জন্মদিন। হুমমম
-Happy Birthday Tahamu 🎂
+Happy Birthday Alif 🎂
 
-27th September,, আপনার Birthday, কি করা যায়,
+10th December ,, আপনার Birthday, কি করা যায়,
 কি করলে আপনার Birthday আরো special করা য়ায়। 
 না, আমি, কবি,না আমি গান পারি, না আমি কোন ফুল, 
 
@@ -336,9 +336,8 @@ Happy Birthday Tahamu 🎂
 বারান্দায় লাগিয়ে দিতে। তাহলে যখন, 
 রাতে বসে আকাশ দেখেন, আমি আপনায় দেখতাম।। 
 
-হতে এই সৌভাগ্য আমার নেই, যার আছে সে যাতে
-আপনার পাশেই থাকে। 
-Happy Birthday Esha, 🎂💗
+হতে এই সৌভাগ্য আমার নেই,
+Happy Birthday Alif, 🎂💗
 
 `;
 
